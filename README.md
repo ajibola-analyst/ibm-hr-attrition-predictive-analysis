@@ -3,7 +3,7 @@
 ## Executive Summary
 A comprehensive inferential analysis of human resources data to identify the statistical drivers of voluntary employee turnover. By translating complex behavioral and demographic data into actionable business narratives, this project provides a data-driven framework for reducing attrition-related operational friction. The baseline voluntary turnover rate was identified as 16.1%, requiring immediate strategic intervention.
 
-![Baseline Attrition](assets/Slide4.png)
+![Baseline Attrition](assets/Slide4.PNG)
 
 ## Technical Stack
 * **Analytical Engine:** IBM SPSS Statistics (Independent-Samples T-Tests, Chi-Square Analysis, Descriptive Modeling)
@@ -23,17 +23,17 @@ Prior to executing inferential statistics in SPSS, the raw 1,470-row dataset und
 ### 1. Departmental Variance
 Not all departments are affected equally. The Sales team is experiencing disproportionate turnover compared to Research & Development, signaling a need for department-specific cultural or structural interventions.
 
-![Departmental Turnover](assets/Slide6.png)
+![Departmental Turnover](assets/Slide6.PNG)
 
 ### 2. The Compensation Gap
 Independent T-Test analysis revealed a massive, statistically significant variance in monthly income between retained and exiting employees. Pay disparity is a primary driver of exit behavior.
 
-![Compensation Variance](assets/Slide7.png)
+![Compensation Variance](assets/Slide7.PNG)
 
 ### 3. Tenure Instability
 The highest flight risk occurs within the 0-2 year tenure window. This massive spike indicates a critical onboarding and early-career engagement gap.
 
-![Tenure Risk](assets/Slide5.png)
+![Tenure Risk](assets/Slide5.PNG)
 
 ## Commercial Recommendations
 
